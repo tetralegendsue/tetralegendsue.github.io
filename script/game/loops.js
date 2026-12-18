@@ -1908,7 +1908,7 @@ export const loops = {
 	  if (game.stat.level >= 200) {
 		  if (gameHandler.game.isEndRoll === false) {
 			gameHandler.game.isEndRoll = true
-			//game.stack.isFading = true
+			game.stack.isFading = true
 			game.stack.endRollStart()
 			rtaGoal = game.rta + 55000
 			if (game.useHeboMusic !== true) {
